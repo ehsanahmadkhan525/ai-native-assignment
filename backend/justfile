@@ -1,0 +1,22 @@
+# Backend dev commands. Run `just` to list them.
+# Each recipe is a thin wrapper over the matching pnpm script.
+
+# install dependencies
+install:
+    pnpm install
+
+# start the API in watch mode (auto-restarts on save)
+api:
+    pnpm dev
+
+# run the test suite once
+tests:
+    pnpm test
+
+# type-check and compile to dist/
+build:
+    pnpm build
+
+# lint the source
+lint:
+    pnpm lint

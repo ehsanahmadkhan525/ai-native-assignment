@@ -1,0 +1,10 @@
+// Type-checks source AND tests without emitting. The build (tsconfig.json)
+// compiles only src/ into dist/; this config keeps the tests type-safe too.
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "."
+  },
+  "include": ["src", "tests"]
+}
